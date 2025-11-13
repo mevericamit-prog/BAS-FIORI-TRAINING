@@ -1,0 +1,35 @@
+<root>
+     <sls>
+         <sorg>1000</sorg>
+         <name>SAP 1000 Ltd</name>
+     </sls>
+     <customers>
+         <id>x11220</id>
+         <fname>SAP 11220</fname>
+         <lname>Pvt Ltd</lname>
+         <ctry>IN</ctry>
+         <sales>100000</sales>
+     </customers>
+     <customers>
+         <id>x11221</id>
+         <fname>SAP 11221</fname>
+         <lname>Pvt Ltd</lname>
+         <ctry>IN</ctry>
+         <sales>200000</sales>
+     </customers>
+     <customers>
+         <id>x11222</id>
+         <fname>SAP 11222</fname>
+         <lname>Pvt Ltd</lname>
+         <ctry>US</ctry>
+         <sales>300000</sales>
+     </customers>
+     <customers>
+         <id>x11223</id>
+         <fname>SAP 11223</fname>
+         <lname>Pvt Ltd</lname>
+         <ctry>US</ctry>
+         <sales>400000</sales>
+     </customers>
+     <sales>99999</sales>
+ </root>
